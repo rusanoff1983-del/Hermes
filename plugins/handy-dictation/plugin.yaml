@@ -1,0 +1,6 @@
+name: handy-dictation
+version: 0.1.0
+description: Control the installed Handy dictation app from Hermes Desktop.
+license: MIT
+provides_tools: []
+provides_hooks: []

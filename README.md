@@ -21,6 +21,7 @@ Each plugin is completely isolated inside its own folder under `plugins/<plugin-
 | Plugin | Description | Documentation & Install |
 | :--- | :--- | :--- |
 | ⚡ **`antigravity-oauth`** | Direct Google Cloud Code / Antigravity OAuth provider (Gemini) with zero extra CLI tools | [👉 Open Plugin](plugins/antigravity-oauth/README.md) |
+| 🎙️ **`handy-dictation`** | Offline dictation using the installed Handy app (Windows) | [Documentation and install](plugins/handy-dictation/README.md) |
 
 *(New plugins are added regularly)*
 
@@ -31,16 +32,17 @@ Each plugin is completely isolated inside its own folder under `plugins/<plugin-
 ```text
 Hermes/
 ├── plugins/
-│   └── antigravity-oauth/      # ⚡ Google Antigravity OAuth Plugin
-│       ├── plugin.yaml
-│       ├── __init__.py
-│       ├── direct.py
-│       ├── wire.mjs
-│       ├── package.json
-│       ├── install.bat
-│       ├── install.sh
-│       ├── README.md           # (EN)
-│       └── README.ru.md        # (RU)
+│   ├── antigravity-oauth/      # ⚡ Google Antigravity OAuth Plugin
+│   │   ├── plugin.yaml
+│   │   ├── __init__.py
+│   │   ├── direct.py
+│   │   ├── wire.mjs
+│   │   ├── package.json
+│   │   ├── install.bat
+│   │   ├── install.sh
+│   │   ├── README.md           # (EN)
+│   │   └── README.ru.md        # (RU)
+│   └── handy-dictation/        # Handy (Windows)
 └── README.md
 ```
 
@@ -50,6 +52,7 @@ Hermes/
 
 1. Choose the desired plugin from the table above and open its folder:
    - **[⚡ Google Antigravity OAuth](plugins/antigravity-oauth/README.md)** — direct Gemini provider with 1-click browser login.
+   - **[🎙️ Handy Dictation](plugins/handy-dictation/README.md)** — install Handy first, then the Hermes plugin.
 
 2. Inside each plugin folder, you will find ready-to-use installation scripts (`install.bat` on Windows, `install.sh` on Linux/macOS) and clear step-by-step instructions.
 
@@ -59,4 +62,3 @@ Hermes/
 
 - This repository **never contains** private tokens, API keys, or user configurations.
 - All credentials are encrypted locally on your machine using Windows DPAPI / secure storage.
-
